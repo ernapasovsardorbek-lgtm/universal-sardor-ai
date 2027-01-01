@@ -1,1 +1,15 @@
 
+print("================================")
+print(" UNIVERSAL SARDOR AI")
+print("================================")
+print("Salom! Men Sardor AI yordamchisiman.")
+print("Men ishga tushishga tayyorman!")
+
+while True:
+    savol = input("\nSiz: ")
+
+    if savol.lower() in ["exit", "stop", "chiqish"]:
+        print("Sardor AI: Xayr!")
+        break
+
+    print("Sardor AI: Siz yozdingiz:", savol)
